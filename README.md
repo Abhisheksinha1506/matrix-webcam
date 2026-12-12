@@ -2,6 +2,8 @@
 
 # ⏻ matrix-webcam
 
+![Concept art: A person at a webcam dissolves into falling green code on a wall of terminal light.](docs/concept-art.svg)
+
 **Your webcam, but make it the Matrix.**
 
 [![PyPI](https://badge.fury.io/py/matrix-webcam.svg)](https://badge.fury.io/py/matrix-webcam)
