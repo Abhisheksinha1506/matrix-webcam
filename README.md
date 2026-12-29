@@ -166,3 +166,11 @@ matrix_webcam/__main__.py   # capture → segment → ASCII → rain, all in one
 tests/test_main.py          # unit tests for the pure helpers
 pyproject.toml              # metadata, dependencies, tool settings
 ```
+
+## CLI Entry Point (`pyproject.toml`)
+
+Installed via `pip install .` (or `pip install -e .`), `pyproject.toml` exposes the `matrix-webcam` console script (`matrix_webcam.__main__:main`):
+
+```bash
+matrix-webcam --help
+```
