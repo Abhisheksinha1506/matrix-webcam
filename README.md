@@ -23,6 +23,9 @@ cascading green characters — all inside a regular terminal window. It is a
 single-file Python program with no servers, accounts, or network calls after
 setup.
 
+
+![matrix-webcam Architecture](docs/architecture.svg)
+
 ## ⚡ Quick start
 
 ```bash
@@ -142,4 +145,3 @@ matrix_webcam/__main__.py   # capture → segment → ASCII → rain, all in one
 tests/test_main.py          # unit tests for the pure helpers
 pyproject.toml              # metadata, dependencies, tool settings
 ```
-
