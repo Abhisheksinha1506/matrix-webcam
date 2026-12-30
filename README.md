@@ -23,30 +23,6 @@ cascading green characters — all inside a regular terminal window. It is a
 single-file Python program with no servers, accounts, or network calls after
 setup.
 
-![matrix-webcam Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (Python)"]
-        UI["pyproject.toml, requirements.txt"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["_Segmenter, segment, close, download_model"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
-
 ## ⚡ Quick start
 
 ```bash
